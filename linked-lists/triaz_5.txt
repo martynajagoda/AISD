@@ -1,0 +1,5 @@
+2024-12-01 20:00 61100837014 czerwony Jan Kowalski 15
+2024-12-01 20:05 44081052350 żółty Anna Nowak 20
+2024-12-01 20:10 93042291303 czerwony Piotr Zięba 20
+2024-12-01 20:15 72092981231 zielony Maria Kwiatkowska 30
+2024-12-01 20:20 94042586068 żółty Krzysztof Wiśniewski 25
